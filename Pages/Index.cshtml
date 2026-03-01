@@ -5,12 +5,14 @@
 }
 
 <div class="text-center">
-    <h1 class="display-4">Create User</h1>
-    <form>
-	    <label asp-for="">
-		    Name
+    <h1 class="display-4">Create Person</h1>
+    <form asp-page="Index">
+	    <div class="form-group">
+	    <label asp-for="Input.Name">
 	    </label>
-	    <input name="name"></input>
+	    <input asp-for="Input.Name"></input>
+	    <span asp-validation-for="Input.Name"></span>
+	    </div>
 	    <button>Create Person</button>
     </form>
 </div>

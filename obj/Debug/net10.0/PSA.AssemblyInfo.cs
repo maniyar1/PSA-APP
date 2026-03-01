@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PSA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b306ef0c7aa7c4bccabbea7e8f76a3a7c61bb1ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("PSA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PSA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

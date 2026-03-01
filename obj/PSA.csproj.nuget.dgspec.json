@@ -1,26 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "/Users/manikamali/Documents/PSA/PSA.csproj": {}
+    "/home/inam/Documents/PSA-APP/PSA.csproj": {}
   },
   "projects": {
-    "/Users/manikamali/Documents/PSA/PSA.csproj": {
+    "/home/inam/Documents/PSA-APP/PSA.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/manikamali/Documents/PSA/PSA.csproj",
+        "projectUniqueName": "/home/inam/Documents/PSA-APP/PSA.csproj",
         "projectName": "PSA",
-        "projectPath": "/Users/manikamali/Documents/PSA/PSA.csproj",
-        "packagesPath": "/Users/manikamali/.nuget/packages/",
-        "outputPath": "/Users/manikamali/Documents/PSA/obj/",
+        "projectPath": "/home/inam/Documents/PSA-APP/PSA.csproj",
+        "packagesPath": "/home/inam/.nuget/packages/",
+        "outputPath": "/home/inam/Documents/PSA-APP/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/manikamali/.nuget/NuGet/NuGet.Config"
+          "/home/inam/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -79,7 +78,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
